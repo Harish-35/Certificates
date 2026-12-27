@@ -1,7 +1,7 @@
 
 # Certificate Name: SQL Injection Attacks
 
-Given By: EC-Council
+## Given By: EC-Council
 
 <img width="600" height="400" alt="SQL Injection  EC-Council" src="https://github.com/user-attachments/assets/2fa7b3ad-5229-437f-b174-45dceb0a0700" />
 
