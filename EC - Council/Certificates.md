@@ -4,6 +4,7 @@
 ### Given By: EC-Council
 
 <img width="600" height="400" alt="SQL Injection  EC-Council" src="https://github.com/user-attachments/assets/2fa7b3ad-5229-437f-b174-45dceb0a0700" />
+#
 
 Gained Skills:
 - SQL Injection Fundamentals
@@ -32,8 +33,6 @@ Other Details:
 <img width="600" height="400" alt="Bash  EC-Council" src="https://github.com/user-attachments/assets/61ce9d5e-bfad-476d-9fda-4eea0222ab77" />
 
 #
-
-
 
 Gained Skills:
 - Bash Shell Scripting
