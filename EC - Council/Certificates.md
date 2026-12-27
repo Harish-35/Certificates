@@ -19,7 +19,7 @@
 - Certification Validity: Three years from the initial certification date, subject to EC-Council requirements.
 
 <br>
-*** 
+
 <br>
 
 # Certificate Name: Linux Crash Course for Beginners
