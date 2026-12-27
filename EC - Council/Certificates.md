@@ -18,9 +18,11 @@
 - Renewal Date: 1 January 2027
 - Certification Validity: Three years from the initial certification date, subject to EC-Council requirements.
 
+
 <br>
 
 <br>
+
 
 # Certificate Name: Linux Crash Course for Beginners
 ### Given By: EC-Council
@@ -42,7 +44,9 @@
 - Certificate Type: Certificate of Achievement
 
 
-***
+<br>
+
+<br>
 
 
 # Certificate Name: SQL Injection Attacks
@@ -64,7 +68,9 @@
 - Certificate Type: Certificate of Achievement
 
 
-***
+<br>
+
+<br>
 
 
 # Certificate Name: Complete Bash Shell Scripting
@@ -85,7 +91,9 @@
 - Issued Date: 20 October 2024
 
 
-***
+<br>
+
+<br>
 
 
 # Certificate Name: Introduction to Dark Web, Anonymity, and Cryptocurrency
