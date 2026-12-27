@@ -83,26 +83,6 @@
 
 
 
-# Certificate Name: Complete Bash Shell Scripting
-
-### Given By: EC-Council Continuing Education
-
-<img width="600" height="400" alt="Bash - EC-Council" src="YOUR_GITHUB_IMAGE_URL" />
-
-#
-
-#### Gained Skills:
-- Learned to write and execute Bash shell scripts for automating tasks in Linux environments.
-- Developed an understanding of shell commands, variables, conditional statements, loops, and scripting fundamentals.
-- Gained practical knowledge of using command-line tools to simplify repetitive system administration tasks.
-- Improved the ability to automate routine operations and perform basic tasks through shell scripting.
-
-#### Other Details:
-- Certificate Number: 366301
-- Duration: 18 Hours
-- Issued Date: 20 October 2024
-- Certificate Type: Validation of Course Completion
-
 
 # Certificate Name: Introduction to Dark Web, Anonymity, and Cryptocurrency
 ### Given By: EC-Council
