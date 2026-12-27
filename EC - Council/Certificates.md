@@ -1,7 +1,7 @@
 
 # Certificate Name: Certified SOC Analyst (CSA)
 ### Given By: EC-Council
-
+<br>
 <img width="600" height="400" alt="ECC-CSA-Certificate jpg" src="https://github.com/user-attachments/assets/a3e3568d-bc76-4690-b14d-a534adfb40cb" />
 
 
