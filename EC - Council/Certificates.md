@@ -7,7 +7,7 @@
 
 #
 
-Gained Skills:
+#### Gained Skills:
 - SQL Injection Fundamentals
 - Understanding SQL Injection Vulnerabilities
 - Web Application Security Concepts
@@ -35,7 +35,7 @@ Other Details:
 
 #
 
-Gained Skills:
+#### Gained Skills:
 - Bash Shell Scripting
 - Linux Command-Line Operations
 - Shell Script Fundamentals
