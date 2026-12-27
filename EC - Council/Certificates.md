@@ -8,13 +8,11 @@
 #
 
 #### Gained Skills:
-- SQL Injection Fundamentals
-- Understanding SQL Injection Vulnerabilities
-- Web Application Security Concepts
-- Database Security Awareness
-- Secure Input Handling Concepts
-- Understanding Web Application Attack Techniques
-Other Details:
+- Developed an understanding of SQL injection vulnerabilities and how they affect web applications.
+- Learned how improper handling of user inputs can create security risks in database-driven applications.
+- Gained awareness of SQL injection attack concepts and secure input-handling practices.
+- Understood the importance of database security and web application vulnerability prevention.
+#### Other Details:
 - Certificate Number: 262741
 - Issued Date: 1 November 2023
 - Certificate Type: Certificate of Achievement
@@ -36,12 +34,10 @@ Other Details:
 #
 
 #### Gained Skills:
-- Bash Shell Scripting
-- Linux Command-Line Operations
-- Shell Script Fundamentals
-- Task Automation
-- Working with Linux Environments
-Other Details:
+- Learned to write and execute Bash shell scripts for automating tasks in Linux environments.
+- Developed an understanding of shell commands, variables, conditional statements, loops, and scripting fundamentals.
+- Gained practical knowledge of using command-line tools to simplify repetitive system administration tasks.
+#### Other Details:
 - Certificate Number: 366301
 - Duration: 18 Hours
 - Issued Date: 20 October 2024
