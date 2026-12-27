@@ -1,3 +1,28 @@
+
+# Certificate Name: SQL Injection Attacks
+
+Given By: EC-Council
+
+Gained Skills:
+- SQL Injection Fundamentals
+- Understanding SQL Injection Vulnerabilities
+- Web Application Security Concepts
+- Database Security Awareness
+- Secure Input Handling Concepts
+- Understanding Web Application Attack Techniques
+Other Details:
+- Certificate Number: 262741
+- Issued Date: 1 November 2023
+- Certificate Type: Certificate of Achievement
+
+
+
+
+
+
+
+
+
 # Certificate Name: Complete Bash Shell Scripting
 
 <img width="600" height="400" alt="Bash  EC-Council" src="https://github.com/user-attachments/assets/61ce9d5e-bfad-476d-9fda-4eea0222ab77" />
