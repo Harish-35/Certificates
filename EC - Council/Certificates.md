@@ -25,6 +25,7 @@
 
 
 # Certificate Name: Linux Crash Course for Beginners
+<br>
 ### Given By: EC-Council
 
 <img width="600" height="400" alt="Linux Crash Course  EC-Council" src="https://github.com/user-attachments/assets/922c891c-2846-4f4f-af92-11052e517e40" />
@@ -50,7 +51,7 @@
 
 
 # Certificate Name: SQL Injection Attacks
-
+<br>
 ### Given By: EC-Council
 
 <img width="600" height="400" alt="SQL Injection  EC-Council" src="https://github.com/user-attachments/assets/2fa7b3ad-5229-437f-b174-45dceb0a0700" />
@@ -74,7 +75,7 @@
 
 
 # Certificate Name: Complete Bash Shell Scripting
-
+<br>
 ### Given By: EC-Council Continuing Education
 
 <img width="600" height="400" alt="Bash  EC-Council" src="https://github.com/user-attachments/assets/61ce9d5e-bfad-476d-9fda-4eea0222ab77" />
@@ -97,6 +98,7 @@
 
 
 # Certificate Name: Introduction to Dark Web, Anonymity, and Cryptocurrency
+<br>
 ### Given By: EC-Council
 
 <img width="600" height="400" alt="Dark Web  EC-Council" src="https://github.com/user-attachments/assets/2e777921-a7b5-4c21-a170-99044715579c" />
