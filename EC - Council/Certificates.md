@@ -1,4 +1,29 @@
 
+
+# Certificate Name: Linux Crash Course for Beginners
+### Given By: EC-Council
+
+<img width="600" height="400" alt="Linux Crash Course  EC-Council" src="https://github.com/user-attachments/assets/922c891c-2846-4f4f-af92-11052e517e40" />
+
+#
+
+#### Gained Skills:
+- Developed a foundational understanding of Linux operating systems and their role in server administration and cybersecurity environments.
+- Learned how to navigate Linux systems and interact with files and directories using command-line operations.
+- Gained practical knowledge of executing basic Linux commands to manage files, directories, and system operations.
+- Developed an understanding of Linux permissions and how access control helps protect system resources.
+- Gained familiarity with working in a Linux command-line environment for basic system administration tasks.
+- Understood how Linux fundamentals support cybersecurity activities, server management, and troubleshooting.
+#### Other Details:
+- Certificate Number: 276940
+- Issued Date: 19 December 2023
+- Certificate Type: Certificate of Achievement
+
+
+
+
+
+
 # Certificate Name: SQL Injection Attacks
 
 ### Given By: EC-Council
