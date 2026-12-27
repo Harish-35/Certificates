@@ -1,6 +1,6 @@
 # Certificate Name: Complete Bash Shell Scripting
 
-<img width="600" height="600" alt="Bash  EC-Council" src="https://github.com/user-attachments/assets/61ce9d5e-bfad-476d-9fda-4eea0222ab77" />
+<img width="600" height="400" alt="Bash  EC-Council" src="https://github.com/user-attachments/assets/61ce9d5e-bfad-476d-9fda-4eea0222ab77" />
 
 
 Given By: EC-Council Continuing Education
