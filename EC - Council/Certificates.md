@@ -18,7 +18,7 @@
 - Renewal Date: 1 January 2027
 - Certification Validity: Three years from the initial certification date, subject to EC-Council requirements.
 
-
+<br>
 *** 
 <br>
 
