@@ -1,4 +1,16 @@
-
+Certificate Name: Cybersecurity Analyst Job Simulation
+Given By: Tata Consultancy Services (TCS) (Forage)
+Gained Skills:
+- Developed an understanding of Identity and Access Management (IAM) fundamentals and their importance in protecting organizational resources.
+- Learned how to assess IAM strategies and understand access management requirements within an organization.
+- Gained exposure to designing customized IAM solutions based on organizational security and access control needs.
+- Developed an understanding of integrating IAM solutions with existing platforms and IT environments.
+- Learned how effective identity management and access control help enforce security policies and reduce unauthorized access risks.
+- Gained awareness of the importance of implementing appropriate access controls to support secure and efficient organizational operations.
+Other Details:
+- Issued Date: 17 March 2026
+- Certificate Type: Certificate of Completion
+- Platform: Forage
 
 
 <br>
