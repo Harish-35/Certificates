@@ -1,7 +1,7 @@
 # Certificate Name: Cybersecurity Analyst Job Simulation
 ### Given By: Tata Consultancy Services (TCS) (Forage)
 <br>
-<img width="600" height="1130" alt="TCS_Cybersecurity_Job_Simulation  Forage" src="https://github.com/user-attachments/assets/6928d254-9c11-427f-8213-cda85d401726" />
+<img width="600" height="400" alt="TCS_Cybersecurity_Job_Simulation  Forage" src="https://github.com/user-attachments/assets/6928d254-9c11-427f-8213-cda85d401726" />
 
 
 
