@@ -2,7 +2,7 @@
 # Certificate Name: Cyber Job Simulation
 ### Given By: Deloitte (Forage)
 <br>
-<img width="1600" height="1130" alt="Deloitte_Cyber_Job_Simulation  Forage" src="https://github.com/user-attachments/assets/11029457-fdad-4e64-b4d6-e57110f7c7f4" />
+<img width="600" height="1130" alt="Deloitte_Cyber_Job_Simulation  Forage" src="https://github.com/user-attachments/assets/11029457-fdad-4e64-b4d6-e57110f7c7f4" />
 
 #### Gained Skills:
 - Developed an understanding of cybersecurity concepts and their application in organizational security environments.
