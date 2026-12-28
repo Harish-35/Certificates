@@ -10,7 +10,7 @@
 - Developed an understanding of integrating IAM solutions with existing platforms and IT environments.
 - Learned how effective identity management and access control help enforce security policies and reduce unauthorized access risks.
 - Gained awareness of the importance of implementing appropriate access controls to support secure and efficient organizational operations.
-Other Details:
+#### Other Details:
 - Issued Date: 17 March 2026
 - Certificate Type: Certificate of Completion
 - Platform: Forage
