@@ -2,7 +2,7 @@
 # Certificate Name: Cybersecurity Job Simulation
 ### Given By: Mastercard & New York Jobs CEO Council (Forage)
 <br>
-<img width="1600" height="1130" alt="Cybersecurity Job Simulation (Masterclass)  Forage" src="https://github.com/user-attachments/assets/21cb7a3a-8390-44eb-9e75-cde78bf3a56c" />
+<img width="600" height="400" alt="Cybersecurity Job Simulation (Masterclass)  Forage" src="https://github.com/user-attachments/assets/21cb7a3a-8390-44eb-9e75-cde78bf3a56c" />
 
 
 #### Gained Skills:
