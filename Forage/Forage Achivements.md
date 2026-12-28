@@ -6,7 +6,7 @@
 - Gained exposure to practical cybersecurity tasks and understood how security principles are applied to address potential threats.
 - Learned about the importance of identifying security risks and following appropriate cybersecurity practices to protect organizational systems.
 - Developed awareness of cybersecurity responsibilities and the role of security professionals in maintaining a secure IT environment.
-Other Details:
+#### Other Details:
 - Issued Date: 2 February 2026
 - Certificate Type: Certificate of Completion
 - Platform: Forage
