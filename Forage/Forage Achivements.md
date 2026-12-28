@@ -1,7 +1,7 @@
 
 # Certificate Name: Cyber Job Simulation
 ### Given By: Deloitte (Forage)
-Gained Skills:
+#### Gained Skills:
 - Developed an understanding of cybersecurity concepts and their application in organizational security environments.
 - Gained exposure to practical cybersecurity tasks and understood how security principles are applied to address potential threats.
 - Learned about the importance of identifying security risks and following appropriate cybersecurity practices to protect organizational systems.
