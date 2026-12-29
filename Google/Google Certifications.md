@@ -58,7 +58,7 @@
 # Certificate Name: Play It Safe: Manage Security Risks
 
 ### Given By: Google – Coursera
-
+<br>
 <img width="600" height="400" alt="2  Google" src="https://github.com/user-attachments/assets/78827a67-66c2-4255-bc84-2156354d97ed" />
 
 #
