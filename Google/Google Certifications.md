@@ -59,7 +59,7 @@
 
 ### Given By: Google – Coursera
 
-<img width="1600" height="1236" alt="2  Google" src="https://github.com/user-attachments/assets/78827a67-66c2-4255-bc84-2156354d97ed" />
+<img width="600" height="400" alt="2  Google" src="https://github.com/user-attachments/assets/78827a67-66c2-4255-bc84-2156354d97ed" />
 
 #
 
