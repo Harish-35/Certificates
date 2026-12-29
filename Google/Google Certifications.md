@@ -118,7 +118,7 @@
 
 ### Given By: Google – Coursera
 <br>
-<img width="600" height="400" alt="Tools of the Trade Linux and SQL" src="YOUR_GITHUB_IMAGE_URL" />
+<img width="1600" height="1236" alt="4  Google" src="https://github.com/user-attachments/assets/e3148e88-8c1d-42f3-b268-a7e67977d42c" />
 
 #
 
