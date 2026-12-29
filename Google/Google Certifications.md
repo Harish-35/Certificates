@@ -4,7 +4,7 @@
 
 <br>
 
-<img width="1600" height="1236" alt="CyberSecurity Certification  Google" src="https://github.com/user-attachments/assets/25bdb859-3328-41c2-a516-18c7f9fbbf3a" />
+<img width="600" height="400" alt="CyberSecurity Certification  Google" src="https://github.com/user-attachments/assets/25bdb859-3328-41c2-a516-18c7f9fbbf3a" />
 
 
 #### Gained Skills:
@@ -19,3 +19,33 @@
 - Issued Date: 11 August 2024
 - Duration: 8 Courses
 - Certificate Type: Professional Certificate
+
+
+<br>
+
+<br>
+
+
+# Certificate Name: Foundations of Cybersecurity
+
+### Given By: Google – Coursera
+
+<img width="600" height="400" alt="1  Google" src="https://github.com/user-attachments/assets/5d6acdf3-e80a-4a7d-8866-e1be8ae24563" />
+
+#
+
+#### Gained Skills:
+
+- Developed an understanding of the core concepts and principles of cybersecurity.
+- Learned about the importance of confidentiality, integrity, and availability (CIA Triad).
+- Explored common cybersecurity threats, attacks, and security vulnerabilities.
+- Understood the roles and responsibilities of cybersecurity professionals.
+- Learned about security frameworks, risk management, and organizational security practices.
+- Gained foundational knowledge of security operations and cybersecurity career paths.
+
+#### Other Details:
+
+- Certificate ID: SGL6AVSUWUNX
+- Issued Date: 22 February 2024
+- Course Type: Online Course
+- Platform: Coursera
