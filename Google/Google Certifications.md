@@ -108,3 +108,32 @@
 - Issued Date: 13 April 2024
 - Course Type: Online Course
 - Platform: Coursera
+
+
+<br>
+
+<br>
+
+# Certificate Name: Tools of the Trade: Linux and SQL
+
+### Given By: Google – Coursera
+
+<img width="600" height="400" alt="Tools of the Trade Linux and SQL" src="YOUR_GITHUB_IMAGE_URL" />
+
+#
+
+#### Gained Skills:
+
+- Developed practical knowledge of Linux operating systems and command-line interfaces.
+- Learned to navigate file systems and manage files and directories using Linux commands.
+- Gained experience using SQL queries to retrieve and analyze data from databases.
+- Learned how to filter, sort, and investigate information using SQL.
+- Understood how Linux and SQL support cybersecurity operations and security investigations.
+- Improved command-line and database skills for security monitoring and analysis.
+
+#### Other Details:
+
+- Certificate ID: 2ZQYFD4864YQ
+- Issued Date: 1 May 2024
+- Course Type: Online Course
+- Platform: Coursera
