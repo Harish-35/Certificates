@@ -89,7 +89,7 @@
 
 ### Given By: Google – Coursera
 <br>
-<img width="600" height="400" alt="Networks and Network Security" src="YOUR_GITHUB_IMAGE_URL" />
+<img width="600" height="400" alt="3  Google" src="https://github.com/user-attachments/assets/58c5b855-19ca-4fe4-b899-2378149c2839" />
 
 #
 
