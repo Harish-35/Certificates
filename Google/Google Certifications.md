@@ -29,7 +29,7 @@
 # Certificate Name: Foundations of Cybersecurity
 
 ### Given By: Google – Coursera
-
+<br>
 <img width="600" height="400" alt="1  Google" src="https://github.com/user-attachments/assets/5d6acdf3-e80a-4a7d-8866-e1be8ae24563" />
 
 #
