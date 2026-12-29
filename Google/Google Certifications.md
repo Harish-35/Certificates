@@ -117,7 +117,7 @@
 # Certificate Name: Tools of the Trade: Linux and SQL
 
 ### Given By: Google – Coursera
-
+<br>
 <img width="600" height="400" alt="Tools of the Trade Linux and SQL" src="YOUR_GITHUB_IMAGE_URL" />
 
 #
