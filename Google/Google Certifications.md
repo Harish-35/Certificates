@@ -78,3 +78,33 @@
 - Issued Date: 19 March 2024
 - Course Type: Online Course
 - Platform: Coursera
+
+
+<br>
+
+<br>
+
+
+# Certificate Name: Connect and Protect: Networks and Network Security
+
+### Given By: Google – Coursera
+<br>
+<img width="600" height="400" alt="Networks and Network Security" src="YOUR_GITHUB_IMAGE_URL" />
+
+#
+
+#### Gained Skills:
+
+- Developed an understanding of computer networking concepts, protocols, and network architecture.
+- Learned about TCP/IP, network communication, and common networking protocols.
+- Explored network security threats, vulnerabilities, and attack techniques.
+- Gained knowledge of firewalls, VPNs, intrusion detection systems, and network security controls.
+- Learned how to identify and protect networks against unauthorized access and cyber threats.
+- Understood network monitoring and security practices for protecting organizational infrastructure.
+
+#### Other Details:
+
+- Certificate ID: XBGSMABERMFJ
+- Issued Date: 13 April 2024
+- Course Type: Online Course
+- Platform: Coursera
