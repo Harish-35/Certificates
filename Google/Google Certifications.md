@@ -49,3 +49,32 @@
 - Issued Date: 22 February 2024
 - Course Type: Online Course
 - Platform: Coursera
+
+
+<br>
+
+<br>
+
+# Certificate Name: Play It Safe: Manage Security Risks
+
+### Given By: Google – Coursera
+
+<img width="1600" height="1236" alt="2  Google" src="https://github.com/user-attachments/assets/78827a67-66c2-4255-bc84-2156354d97ed" />
+
+#
+
+#### Gained Skills:
+
+- Learned to identify, assess, and manage cybersecurity risks within organizations.
+- Developed an understanding of security risk assessment and mitigation strategies.
+- Explored security policies, procedures, and best practices for protecting organizational assets.
+- Learned about security frameworks and their importance in risk management.
+- Understood the role of compliance, security controls, and organizational security standards.
+- Gained knowledge of applying risk management principles to real-world cybersecurity scenarios.
+
+#### Other Details:
+
+- Certificate ID: C5LQ76EWEZG8
+- Issued Date: 19 March 2024
+- Course Type: Online Course
+- Platform: Coursera
