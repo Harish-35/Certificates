@@ -236,7 +236,7 @@
 
 ### Given By: Google – Coursera
 <br>
-<img width="600" height="400" alt="Prepare for Cybersecurity Jobs" src="YOUR_GITHUB_IMAGE_URL" />
+<img width="1600" height="1236" alt="8  Google" src="https://github.com/user-attachments/assets/9ab15c0a-b425-4426-a08d-22927107b928" />
 
 #
 
