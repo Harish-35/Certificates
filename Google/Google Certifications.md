@@ -167,3 +167,33 @@
 - Issued Date: 26 June 2024
 - Course Type: Online Course
 - Platform: Coursera
+
+
+<br>
+
+<br>
+
+
+# Certificate Name: Sound the Alarm: Detection and Response
+
+### Given By: Google – Coursera
+
+<img width="600" height="400" alt="Detection and Response" src="YOUR_GITHUB_IMAGE_URL" />
+
+#
+
+#### Gained Skills:
+
+- Developed an understanding of security monitoring, threat detection, and incident response.
+- Learned to identify suspicious activities and potential security incidents.
+- Explored security information and event management (SIEM) tools and their applications.
+- Understood the fundamentals of security alerts, event analysis, and incident investigation.
+- Learned about incident response procedures and techniques for handling security incidents.
+- Gained knowledge of documenting security incidents and recommending appropriate mitigation measures.
+
+#### Other Details:
+
+- Certificate ID: SKLLKJP3GZY6
+- Issued Date: 17 July 2024
+- Course Type: Online Course
+- Platform: Coursera
