@@ -207,7 +207,7 @@
 
 ### Given By: Google – Coursera
 
-<img width="600" height="400" alt="Automate Cybersecurity Tasks with Python" src="YOUR_GITHUB_IMAGE_URL" />
+<img width="1600" height="1236" alt="7  Google" src="https://github.com/user-attachments/assets/57c5a988-0d20-4409-bf05-1573537bcc9d" />
 
 #
 
