@@ -226,3 +226,32 @@
 - Issued Date: 11 August 2024
 - Course Type: Online Course
 - Platform: Coursera
+
+
+<br>
+
+<br>
+
+# Certificate Name: Put It to Work: Prepare for Cybersecurity Jobs
+
+### Given By: Google – Coursera
+
+<img width="600" height="400" alt="Prepare for Cybersecurity Jobs" src="YOUR_GITHUB_IMAGE_URL" />
+
+#
+
+#### Gained Skills:
+
+- Developed an understanding of cybersecurity career opportunities and job responsibilities.
+- Learned how to prepare for cybersecurity job applications and technical interviews.
+- Explored practical approaches to presenting cybersecurity knowledge and skills.
+- Improved understanding of professional communication and workplace expectations.
+- Learned how to apply cybersecurity concepts to professional scenarios.
+- Developed career preparation skills for entry-level cybersecurity roles.
+
+#### Other Details:
+
+- Certificate ID: K3RWEM8GLY9W
+- Issued Date: 11 August 2024
+- Course Type: Online Course
+- Platform: Coursera
