@@ -178,7 +178,7 @@
 
 ### Given By: Google – Coursera
 <br>
-<img width="600" height="400" alt="Detection and Response" src="YOUR_GITHUB_IMAGE_URL" />
+<img width="1600" height="1236" alt="6  Google" src="https://github.com/user-attachments/assets/faa1764c-563e-42ec-8ae9-657df0abbc5d" />
 
 #
 
