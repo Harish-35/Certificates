@@ -148,7 +148,7 @@
 
 ### Given By: Google – Coursera
 <br>
-<img width="600" height="1236" alt="5  Google" src="https://github.com/user-attachments/assets/6b82b451-163e-4bd7-bfa7-c3e798013976" />
+<img width="600" height="400" alt="5  Google" src="https://github.com/user-attachments/assets/6b82b451-163e-4bd7-bfa7-c3e798013976" />
 
 #
 
