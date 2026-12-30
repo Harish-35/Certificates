@@ -177,7 +177,7 @@
 # Certificate Name: Sound the Alarm: Detection and Response
 
 ### Given By: Google – Coursera
-
+<br>
 <img width="600" height="400" alt="Detection and Response" src="YOUR_GITHUB_IMAGE_URL" />
 
 #
