@@ -235,7 +235,7 @@
 # Certificate Name: Put It to Work: Prepare for Cybersecurity Jobs
 
 ### Given By: Google – Coursera
-
+<br>
 <img width="600" height="400" alt="Prepare for Cybersecurity Jobs" src="YOUR_GITHUB_IMAGE_URL" />
 
 #
