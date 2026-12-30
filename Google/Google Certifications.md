@@ -197,3 +197,32 @@
 - Issued Date: 17 July 2024
 - Course Type: Online Course
 - Platform: Coursera
+
+
+<br>
+
+<br>
+
+# Certificate Name: Automate Cybersecurity Tasks with Python
+
+### Given By: Google – Coursera
+
+<img width="600" height="400" alt="Automate Cybersecurity Tasks with Python" src="YOUR_GITHUB_IMAGE_URL" />
+
+#
+
+#### Gained Skills:
+
+- Developed foundational Python programming skills for cybersecurity applications.
+- Learned to use Python to automate repetitive cybersecurity tasks.
+- Gained experience working with Python functions, loops, conditional statements, and data structures.
+- Learned to work with files and process security-related information using Python.
+- Explored regular expressions and their applications in searching and analyzing data.
+- Understood how Python automation can support security operations and threat analysis.
+
+#### Other Details:
+
+- Certificate ID: R4WX8BV0AKF5
+- Issued Date: 11 August 2024
+- Course Type: Online Course
+- Platform: Coursera
