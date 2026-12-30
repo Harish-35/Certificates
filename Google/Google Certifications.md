@@ -137,3 +137,33 @@
 - Issued Date: 1 May 2024
 - Course Type: Online Course
 - Platform: Coursera
+
+
+<br>
+
+<br>
+
+
+# Certificate Name: Assets, Threats, and Vulnerabilities
+
+### Given By: Google – Coursera
+<br>
+<img width="600" height="400" alt="Assets Threats and Vulnerabilities" src="YOUR_GITHUB_IMAGE_URL" />
+
+#
+
+#### Gained Skills:
+
+- Learned to identify and classify organizational assets and their security requirements.
+- Developed an understanding of cybersecurity threats, vulnerabilities, and attack vectors.
+- Explored common security risks and techniques used by malicious actors.
+- Learned about vulnerability assessment and security risk analysis.
+- Understood security controls and mitigation techniques for protecting organizational assets.
+- Gained knowledge of threat intelligence and vulnerability management practices.
+
+#### Other Details:
+
+- Certificate ID: B6RADPVGPB34
+- Issued Date: 26 June 2024
+- Course Type: Online Course
+- Platform: Coursera
